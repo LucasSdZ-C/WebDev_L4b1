@@ -1,1 +1,103 @@
+//estilos.css
+:root {
+  --bg-color: #f4f6f9;
+  --surface-color: #ffffff;
+  --primary-color: #1e3a8a;
+  --secondary-color: #0d9488;
+  --text-color: #1f2937;
+  --inverse-text-color: #ffffff;
+  --border-color: #cbd5e1;
+
+  --font-sans: 'Segoe UI', Arial, sans-serif;
+  --font-serif: 'Georgia', serif;
+  --font-mono: 'Consolas', monospace;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.5;
+}
+
+header {
+  background: var(--primary-color);
+  color: var(--inverse-text-color);
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+header img { max-height: 44px; border-radius: 6px; }
+h1, h2, h3, th { font-family: var(--font-serif); }
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--secondary-color);
+  padding: 0.7rem 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; }
+nav a { color: var(--inverse-text-color); text-decoration: none; font-weight: 600; }
+nav a:hover { text-decoration: underline; }
+
+main { max-width: 1050px; margin: 2rem auto; padding: 0 1.5rem; }
+
+main:has(> section) {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+main:has(> section) > h2 { grid-column: 1 / -1; }
+
+section, form {
+  background: var(--surface-color);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+main img { max-width: 100%; height: auto; border-radius: 6px; margin: 0.5rem 0; }
+
+input, textarea {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.25rem;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  font-family: var(--font-sans);
+}
+textarea { font-family: var(--font-mono); min-height: 90px; }
+
+button {
+  background: var(--primary-color);
+  color: var(--inverse-text-color);
+  border: none;
+  padding: 0.5rem 0.9rem;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 0.3rem;
+}
+
+table { width: 100%; border-collapse: collapse; background: var(--surface-color); }
+th, td { padding: 0.65rem; border: 1px solid var(--border-color); text-align: left; }
+th { background: var(--primary-color); color: var(--inverse-text-color); }
+
+footer {
+  background: var(--primary-color);
+  color: var(--inverse-text-color);
+  text-align: center;
+  padding: 1.2rem;
+  margin-top: 2.5rem;
+}
+footer a { color: var(--inverse-text-color);
 
